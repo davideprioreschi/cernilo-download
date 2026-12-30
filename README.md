@@ -20,7 +20,7 @@ Cernilo crea una cartella per ogni tipo di file (Foto, Video, Musica, Audio, Doc
 
 Prima di toccare qualcosa Cernilo copia l'intera cartella e rilegge ogni copia per controllare che sia identica all'originale. Se anche un solo file non si riesce a copiare, si ferma e non modifica niente.
 
-Il programma non cancella file. Quelli che scarti finiscono nella sottocartella `Deleted`, da dove puoi recuperarli, e l'ultimo riordino si può annullare.
+Il programma non cancella file. Quelli che elimini finiscono nella sottocartella `Eliminati`, da dove puoi recuperarli, e l'ultimo riordino si può annullare.
 
 ![La cartella scelta, con il conteggio dei file](img/cartella.png)
 
@@ -28,11 +28,11 @@ Il programma non cancella file. Quelli che scarti finiscono nella sottocartella 
 
 Le copie identiche vengono riconosciute byte per byte. Le foto e i video vengono confrontati anche per somiglianza, quindi saltano fuori la versione rimpicciolita, quella ricompressa e quella ruotata.
 
-All'inizio sono tutte tenute. Per scartarne una premi il pulsante col cestino, e con "Riprendi" torni indietro. Toccando una foto la vedi grande, senza cambiare niente. Le copie si aprono affiancate a tutto schermo; "Mostra menu e gruppi" riporta la barra laterale e l'elenco dei gruppi.
+All'inizio sono tutte tenute. Per eliminarne una premi il pulsante col cestino, e con "Riprendi" torni indietro. Toccando una foto la vedi grande, senza cambiare niente. Le copie si aprono affiancate a tutto schermo; "Mostra menu e gruppi" riporta la barra laterale e l'elenco dei gruppi.
 
 ![Tre copie della stessa foto a confronto](img/duplicati.png)
 
-Prima di confermare puoi scorrere tutti i file, cercarli per nome, filtrarli per tipo, scartarli o ruotarli a mano.
+Prima di confermare puoi scorrere tutti i file, cercarli per nome, filtrarli per tipo, eliminarli o ruotarli a mano.
 
 ![L'elenco di tutti i file](img/tutti-i-file.png)
 
@@ -42,7 +42,7 @@ Il riepilogo mostra come diventerà la cartella. Finché non premi "Riordina la 
 
 ![Il riepilogo prima del riordino](img/riepilogo.png)
 
-Durante il riordino Cernilo, se vuoi, converte le foto HEIC in PNG e raddrizza le immagini usando l'orientamento registrato dalla fotocamera. Gli originali restano in `Deleted`.
+Durante il riordino Cernilo, se vuoi, converte le foto HEIC in PNG e raddrizza le immagini usando l'orientamento registrato dalla fotocamera. Gli originali restano in `Eliminati`.
 
 ## Come si usa
 
@@ -56,7 +56,7 @@ Il programma non ha una firma digitale, quindi al primo avvio Windows può mostr
 
 ## La prima volta
 
-Al primo avvio parte una guida di sette schermate. In alcune si prova direttamente: scartare una copia col cestino, riprenderla, simulare il riordino. La puoi saltare e riaprire quando vuoi da Impostazioni.
+Al primo avvio parte una guida di sette schermate. In alcune si prova direttamente: eliminare una copia col cestino, riprenderla, simulare il riordino. La puoi saltare e riaprire quando vuoi da Impostazioni.
 
 ![Una schermata della guida](img/tutorial.png)
 
