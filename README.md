@@ -28,7 +28,7 @@ Il programma non cancella file. Quelli che scarti finiscono nella sottocartella 
 
 Le copie identiche vengono riconosciute byte per byte. Le foto e i video vengono confrontati anche per somiglianza, quindi saltano fuori la versione rimpicciolita, quella ricompressa e quella ruotata.
 
-Decidi tu cosa tenere, gruppo per gruppo: una copia, due, tutte. Passando sopra una foto si apre una lente che ingrandisce lo stesso punto su tutte le copie, comoda per capire quale è venuta meglio.
+Decidi tu cosa tenere, gruppo per gruppo: una copia, due, tutte. Le copie si aprono affiancate a tutto schermo, e con "Ingrandisci" ne guardi una da sola. "Mostra elenco" riporta la barra laterale e l'elenco dei gruppi.
 
 ![Tre copie della stessa foto a confronto](img/duplicati.png)
 
@@ -56,7 +56,7 @@ Il programma non ha una firma digitale, quindi al primo avvio Windows può mostr
 
 ## La prima volta
 
-Al primo avvio parte una guida di otto schermate. In alcune si prova direttamente: scegliere quali copie tenere, usare la lente, scartare un file. La puoi saltare e riaprire quando vuoi da Impostazioni.
+Al primo avvio parte una guida di sette schermate. In alcune si prova direttamente: scegliere quali copie tenere, scartare un file, simulare il riordino. La puoi saltare e riaprire quando vuoi da Impostazioni.
 
 ![Una schermata della guida](img/tutorial.png)
 
