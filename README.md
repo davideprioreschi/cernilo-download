@@ -1,1 +1,77 @@
-# cernilo-download
+<img src="img/logo.svg" width="96" alt="">
+
+# Cernilo
+
+Cernilo mette in ordine una cartella piena di foto, video, musica e documenti accumulati negli anni, e trova i doppioni.
+
+È un programma per Windows fatto di un solo file. Non si installa: lo scarichi, lo apri e funziona, anche da una chiavetta.
+
+**[Scarica Cernilo.exe](https://github.com/davideprioreschi/cernilo-download/releases/latest)**
+
+![La prima schermata](img/benvenuto.png)
+
+## A cosa serve
+
+Le cartelle delle foto finiscono quasi sempre così: la stessa immagine salvata tre volte, la versione ridotta arrivata su WhatsApp, file HEIC del telefono che il computer apre male, video girati di lato, PDF e musica mescolati al resto.
+
+Cernilo crea una cartella per ogni tipo di file (Foto, Video, Musica, Audio, Documenti, Archivi, Programmi, Altro) e ci sposta dentro i file, mantenendo le sottocartelle che avevi. Se avevi `Vacanze al lago` con foto e video, dopo trovi `Foto\Vacanze al lago` e `Video\Vacanze al lago`.
+
+## Prima di tutto, il backup
+
+Prima di toccare qualcosa Cernilo copia l'intera cartella e rilegge ogni copia per controllare che sia identica all'originale. Se anche un solo file non si riesce a copiare, si ferma e non modifica niente.
+
+Il programma non cancella file. Quelli che scarti finiscono nella sottocartella `Deleted`, da dove puoi recuperarli, e l'ultimo riordino si può annullare.
+
+![La cartella scelta, con il conteggio dei file](img/cartella.png)
+
+## I doppioni
+
+Le copie identiche vengono riconosciute byte per byte. Le foto e i video vengono confrontati anche per somiglianza, quindi saltano fuori la versione rimpicciolita, quella ricompressa e quella ruotata.
+
+Decidi tu cosa tenere, gruppo per gruppo: una copia, due, tutte. Passando sopra una foto si apre una lente che ingrandisce lo stesso punto su tutte le copie, comoda per capire quale è venuta meglio.
+
+![Tre copie della stessa foto a confronto](img/duplicati.png)
+
+Prima di confermare puoi scorrere tutti i file, cercarli per nome, filtrarli per tipo, scartarli o ruotarli a mano.
+
+![L'elenco di tutti i file](img/tutti-i-file.png)
+
+## Il riordino
+
+Il riepilogo mostra come diventerà la cartella. Finché non premi "Riordina la cartella" non cambia nulla.
+
+![Il riepilogo prima del riordino](img/riepilogo.png)
+
+Durante il riordino Cernilo, se vuoi, converte le foto HEIC in PNG e raddrizza le immagini usando l'orientamento registrato dalla fotocamera. Gli originali restano in `Deleted`.
+
+## Come si usa
+
+1. Scarica `Cernilo.exe` dall'ultima [release](https://github.com/davideprioreschi/cernilo-download/releases/latest) e mettilo dove vuoi, per esempio sul Desktop.
+2. Aprilo e scegli la cartella. La prima volta prova con una cartella piccola.
+3. Premi "Fai il backup e analizza".
+4. Controlla i doppioni, poi il riepilogo.
+5. Premi "Riordina la cartella".
+
+Il programma non ha una firma digitale, quindi al primo avvio Windows può mostrare l'avviso di SmartScreen. In quel caso: "Ulteriori informazioni", poi "Esegui comunque".
+
+## Aggiornamenti
+
+A ogni avvio Cernilo controlla se qui c'è una versione più nuova. Se c'è la scarica, verifica che il file sia integro e si riapre aggiornato. Non lo fa mentre stai lavorando su una cartella. Il controllo si può avviare anche a mano da Impostazioni.
+
+Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, e scegliere il colore del programma.
+
+![Impostazioni con il tema scuro](img/impostazioni-scuro.png)
+
+## Cosa serve
+
+- Windows 10 o 11 con WebView2 (su Windows 11 c'è già).
+- Spazio libero per il backup, pari alla dimensione della cartella. Può stare anche su un altro disco.
+
+L'analisi avviene sul tuo computer: i file non vengono inviati da nessuna parte. L'unico collegamento a internet è quello verso GitHub per gli aggiornamenti.
+
+## Limiti da conoscere
+
+- Musica, audio, documenti e file RAW sono considerati doppioni solo se identici.
+- La somiglianza non è infallibile. Guarda i gruppi prima di confermarli tutti insieme, soprattutto con l'impostazione "Ampia" e con le foto di documenti.
+- Una foto storta che non porta l'informazione sull'orientamento va ruotata a mano.
+- Non usarlo su cartelle di programmi o di progetti: separare i file per tipo li romperebbe.
