@@ -28,7 +28,7 @@ Il programma non cancella file. Quelli che scarti finiscono nella sottocartella 
 
 Le copie identiche vengono riconosciute byte per byte. Le foto e i video vengono confrontati anche per somiglianza, quindi saltano fuori la versione rimpicciolita, quella ricompressa e quella ruotata.
 
-Decidi tu cosa tenere, gruppo per gruppo: una copia, due, tutte. Le copie si aprono affiancate a tutto schermo, e con "Ingrandisci" ne guardi una da sola. "Mostra elenco" riporta la barra laterale e l'elenco dei gruppi.
+All'inizio sono tutte tenute. Per scartarne una premi il pulsante col cestino, e con "Riprendi" torni indietro. Toccando una foto la vedi grande, senza cambiare niente. Le copie si aprono affiancate a tutto schermo; "Mostra menu e gruppi" riporta la barra laterale e l'elenco dei gruppi.
 
 ![Tre copie della stessa foto a confronto](img/duplicati.png)
 
@@ -56,7 +56,7 @@ Il programma non ha una firma digitale, quindi al primo avvio Windows può mostr
 
 ## La prima volta
 
-Al primo avvio parte una guida di sette schermate. In alcune si prova direttamente: scegliere quali copie tenere, scartare un file, simulare il riordino. La puoi saltare e riaprire quando vuoi da Impostazioni.
+Al primo avvio parte una guida di sette schermate. In alcune si prova direttamente: scartare una copia col cestino, riprenderla, simulare il riordino. La puoi saltare e riaprire quando vuoi da Impostazioni.
 
 ![Una schermata della guida](img/tutorial.png)
 
@@ -64,7 +64,7 @@ Al primo avvio parte una guida di sette schermate. In alcune si prova direttamen
 
 A ogni avvio Cernilo controlla se qui c'è una versione più nuova. Se c'è la scarica, verifica che il file sia integro e si riapre aggiornato. Non lo fa mentre stai lavorando su una cartella. Se la versione nuova non parte, per esempio perché la blocca l'antivirus, resta quella di prima. Dopo un aggiornamento ti mostra cosa è cambiato. Il controllo si può avviare anche a mano da Impostazioni.
 
-Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, e scegliere il colore del programma.
+Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, scegliere il colore del programma e ingrandire le scritte.
 
 ![Impostazioni con il tema scuro](img/impostazioni-scuro.png)
 
@@ -78,6 +78,6 @@ L'analisi avviene sul tuo computer: i file non vengono inviati da nessuna parte.
 ## Limiti da conoscere
 
 - Musica, audio, documenti e file RAW sono considerati doppioni solo se identici.
-- La somiglianza non è infallibile. Guarda i gruppi prima di confermarli tutti insieme, soprattutto con l'impostazione "Ampia" e con le foto di documenti.
+- La somiglianza non è infallibile. Guarda i gruppi prima di confermarli tutti insieme, soprattutto con "Anche simili" e con le foto di documenti.
 - Una foto storta che non porta l'informazione sull'orientamento va ruotata a mano.
 - Non usarlo su cartelle di programmi o di progetti: separare i file per tipo li romperebbe.
