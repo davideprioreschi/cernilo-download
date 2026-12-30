@@ -54,9 +54,15 @@ Durante il riordino Cernilo, se vuoi, converte le foto HEIC in PNG e raddrizza l
 
 Il programma non ha una firma digitale, quindi al primo avvio Windows può mostrare l'avviso di SmartScreen. In quel caso: "Ulteriori informazioni", poi "Esegui comunque".
 
+## La prima volta
+
+Al primo avvio parte una guida di otto schermate. In alcune si prova direttamente: scegliere quali copie tenere, usare la lente, scartare un file. La puoi saltare e riaprire quando vuoi da Impostazioni.
+
+![Una schermata della guida](img/tutorial.png)
+
 ## Aggiornamenti
 
-A ogni avvio Cernilo controlla se qui c'è una versione più nuova. Se c'è la scarica, verifica che il file sia integro e si riapre aggiornato. Non lo fa mentre stai lavorando su una cartella. Il controllo si può avviare anche a mano da Impostazioni.
+A ogni avvio Cernilo controlla se qui c'è una versione più nuova. Se c'è la scarica, verifica che il file sia integro e si riapre aggiornato. Non lo fa mentre stai lavorando su una cartella. Se la versione nuova non parte, per esempio perché la blocca l'antivirus, resta quella di prima. Dopo un aggiornamento ti mostra cosa è cambiato. Il controllo si può avviare anche a mano da Impostazioni.
 
 Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, e scegliere il colore del programma.
 
