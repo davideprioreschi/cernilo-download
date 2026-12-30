@@ -16,9 +16,9 @@ Le cartelle delle foto finiscono quasi sempre così: la stessa immagine salvata 
 
 Cernilo crea una cartella per ogni tipo di file (Foto, Video, Musica, Audio, Documenti, Archivi, Programmi, Altro) e ci sposta dentro i file, mantenendo le sottocartelle che avevi. Se avevi `Vacanze al lago` con foto e video, dopo trovi `Foto\Vacanze al lago` e `Video\Vacanze al lago`.
 
-## Prima di tutto, il backup
+## Il backup
 
-Prima di toccare qualcosa Cernilo copia l'intera cartella e rilegge ogni copia per controllare che sia identica all'originale. Se anche un solo file non si riesce a copiare, si ferma e non modifica niente.
+Se lasci acceso il backup (lo è di partenza), prima di toccare qualcosa Cernilo copia l'intera cartella e rilegge ogni copia per controllare che sia identica all'originale. Se anche un solo file non si riesce a copiare, si ferma e non modifica niente. Se non ti serve, o hai già una copia tua, lo puoi spegnere.
 
 Il programma non cancella file. Quelli che elimini finiscono nella sottocartella `Eliminati`, da dove puoi recuperarli, e l'ultimo riordino si può annullare.
 
@@ -48,7 +48,7 @@ Durante il riordino Cernilo, se vuoi, converte le foto HEIC in PNG e raddrizza l
 
 1. Scarica `Cernilo.exe` dall'ultima [release](https://github.com/davideprioreschi/cernilo-download/releases/latest) e mettilo dove vuoi, per esempio sul Desktop.
 2. Aprilo e scegli la cartella. La prima volta prova con una cartella piccola.
-3. Premi "Fai il backup e analizza".
+3. Scegli se fare il backup, poi premi "Fai il backup e analizza" (oppure "Analizza la cartella").
 4. Controlla i doppioni, poi il riepilogo.
 5. Premi "Riordina la cartella".
 
@@ -64,6 +64,8 @@ Al primo avvio parte una guida di sette schermate. In alcune si prova direttamen
 
 A ogni avvio Cernilo controlla se qui c'è una versione più nuova. Se c'è la scarica, verifica che il file sia integro e si riapre aggiornato. Non lo fa mentre stai lavorando su una cartella. Se la versione nuova non parte, per esempio perché la blocca l'antivirus, resta quella di prima. Dopo un aggiornamento ti mostra cosa è cambiato. Il controllo si può avviare anche a mano da Impostazioni.
 
+Se hai una versione fino alla 1.0.4 e il controllo dice "Non riesco a collegarmi", scarica una volta `Cernilo.exe` dall'ultima release e sostituisci il vecchio.
+
 Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, scegliere il colore del programma e ingrandire le scritte.
 
 ![Impostazioni con il tema scuro](img/impostazioni-scuro.png)
@@ -71,7 +73,7 @@ Il tema segue quello di Windows; puoi fissarlo chiaro o scuro, scegliere il colo
 ## Cosa serve
 
 - Windows 10 o 11 con WebView2 (su Windows 11 c'è già).
-- Spazio libero per il backup, pari alla dimensione della cartella. Può stare anche su un altro disco.
+- Se fai il backup, spazio libero pari alla dimensione della cartella. Può stare anche su un altro disco.
 
 L'analisi avviene sul tuo computer: i file non vengono inviati da nessuna parte. L'unico collegamento a internet è quello verso GitHub per gli aggiornamenti.
 
